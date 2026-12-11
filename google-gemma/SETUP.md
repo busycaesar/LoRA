@@ -30,7 +30,7 @@ Open `kaggle.json` in a text editor. It looks like this:
 
 You will need both values in step 5.
 
-## 4. Open [this notebook](https://colab.research.google.com/github/busycaesar/LoRA/blob/Master/google-gemma/gemma.ipynb) in Google Colab
+## 4. Open [this notebook](https://colab.research.google.com/github/busycaesar/LoRA/blob/Master/google-gemma/gemma-workshop.ipynb) in Google Colab
 
 Sign in with your Google account.
 
